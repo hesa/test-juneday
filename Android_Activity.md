@@ -109,9 +109,9 @@ startActivity(intent);
 
 If you want to start an activity and pass information to that Activity
 you simply use the methods
-[<https://developer.android.com/reference/android/content/Intent.html#putExtra>()
+[https://developer.android.com/reference/android/content/Intent.html#putExtra()
 putExtra()] and
-[<https://developer.android.com/reference/android/content/Intent.html#getExtras>()
+[https://developer.android.com/reference/android/content/Intent.html#getExtras()
 getExtras()]. The methods `getExtras` and `putExtra` let you store
 store objects together with a key. As an example you can pass a `User`
 object in the bundle together with the key "user" and in the Activity
