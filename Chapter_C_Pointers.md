@@ -662,27 +662,27 @@ Recompile and execute: `gcc check_size.c -o check_size && ./check_size`
 
 **12.** 8 (on the author’s computer/OS).
 
-`Add the following lines to the code above:`  
+Add the following lines to the code above: 
 
-``` C
+```C
   printf ("Size of long:  %lu\n", sizeof(long*));
   printf ("Size of long*: %lu\n", sizeof(long*));
 ```
 
-`Recompile and execute: ``gcc check_size.c -o check_size && ./check_size`
+Recompile and execute: `gcc check_size.c -o check_size && ./check_size`
 
 **13.** 8 (on the author’s computer/OS).
 
 `Add the following lines to the code above:`  
 
-``` C
+```C
   printf ("Size of long long:  %lu\n", sizeof(long long*));
   printf ("Size of long long*: %lu\n", sizeof(long long*));
 ```
 
-`Recompile and execute: ``gcc check_size.c -o check_size && ./check_size`
+Recompile and execute: `gcc check_size.c -o check_size && ./check_size`
 
-`Check out the source code here: `[`1`](https://github.com/progund/programming-with-c/blob/master/c-pointers/pointer-variables/check_size.c)` `
+Check out the source code here: `[`1`](https://github.com/progund/programming-with-c/blob/master/c-pointers/pointer-variables/check_size.c)` `
 
 </div>
 
