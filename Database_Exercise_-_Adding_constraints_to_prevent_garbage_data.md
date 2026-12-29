@@ -566,8 +566,8 @@ Error: CHECK constraint failed: books3
 
 </div>
 
-**Hint: see \[Simulating enum types in SQLite as a form of
-constraint\](\_Media_DB_SQLite-Simulating_enums.pdf.md) slides for some
+**Hint: see [Simulating enum types in SQLite as a form of
+constraint](\_Media_DB_SQLite-Simulating_enums.pdf.md) slides for some
 examples.**
 
 ## Task 4 - NOT NULL constraint
@@ -859,7 +859,7 @@ that and twist it around.
 
 ## Suggested solutions to check-your-progress questions
 
-\[SQL_constraints_Check_Answers\](SQL_constraints_Check_Answers.md)
+[SQL_constraints_Check_Answers](SQL_constraints_Check_Answers.md)
 
 # Links
 
@@ -869,10 +869,10 @@ For those readers/students who wishes to learn a little about how
 MariaDB/MySQL handles constraints (optional reading!), here's a few
 hints:
 
-- \[MariaDB version (optional
-  reading)\](Database_MariaDB_constraints_triggers.md)
-- \[MariaDB/MySQL syntax for enum types (optional
-  reading)\](Database_MariaDB_Enum.md)
+- [MariaDB version (optional
+  reading)](Database_MariaDB_constraints_triggers.md)
+- [MariaDB/MySQL syntax for enum types (optional
+  reading)](Database_MariaDB_Enum.md)
 
 ## Source code etc
 

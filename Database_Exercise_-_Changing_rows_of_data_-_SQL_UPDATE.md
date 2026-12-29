@@ -288,7 +288,7 @@ Check that only the new Honda was updated.
 
 ## Answers
 
-You can find suggested answers \[here\](SQL_UPDATE_Check_Answers.md).
+You can find suggested answers [here](SQL_UPDATE_Check_Answers.md).
 
 # Links
 

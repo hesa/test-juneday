@@ -8,7 +8,7 @@ Expand using link to the right to see the full content.
 
 ## Books this chapter belongs to
 
-- \[Bash-introduction\](Bash-introduction.md)
+- [Bash-introduction](Bash-introduction.md)
 
 ## Introduction
 
@@ -75,8 +75,8 @@ able to use a redirect if present, and run interactively otherwise).
 
 ## Chapter slides
 
-- \[Bash - redirecting
-  streams\](\_Media_L05-Bash-cygwin-redirecting.pdf.md)
+- [Bash - redirecting
+  streams](\_Media_L05-Bash-cygwin-redirecting.pdf.md)
 
 ## Chapter videos
 
@@ -277,7 +277,7 @@ file9
 Can you come up with a command line using grep to find only the lines
 with an even number?
 
-See also: \[Grep\](Grep.md)
+See also: [Grep](Grep.md)
 
 ## Ex 05 - commands reading input from a file
 
@@ -441,10 +441,10 @@ called a pipe.
 
 ## See also
 
-- \[Redirect\_(short)\](Redirect\_(short).md)
+- [Redirect\_(short)](Redirect\_(short).md)
 
 The next book to read should be
-\[Bash_Programming\](Bash_Programming.md)!
+[Bash_Programming](Bash_Programming.md)!
 
 <a href="Category:Bash" class="wikilink"
 title="Category:Bash">Category:Bash</a>

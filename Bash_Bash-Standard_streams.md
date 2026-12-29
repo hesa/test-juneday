@@ -8,7 +8,7 @@ Expand using link to the right to see the full content.
 
 ## Books this chapter belongs to
 
-- \[Bash-introduction\](Bash-introduction.md)
+- [Bash-introduction](Bash-introduction.md)
 
 ## Introduction
 
@@ -111,9 +111,9 @@ sending it to the dbms using redirection or pipes!
 </div>
 
 - [Standard streams - vimeo
-  channel(eng)](https://vimeo.com/channels/1118581) - \[Standard
+  channel(eng)](https://vimeo.com/channels/1118581) - [Standard
   streams - introduction (PDF,
-  English)\](\_Media_Bash-streams-introduction.pdf.md)
+  English)](\_Media_Bash-streams-introduction.pdf.md)
 - [Introduktion till strömmar - vimeokanal
   (swe)](https://vimeo.com/channels/1118573)
 
@@ -137,16 +137,16 @@ Lecture - Streams introduction:
 
 - [Bash Strömmar (Full
   playlist)](https://vimeo.com/couchmode/channels/1118573) \| [Bash -
-  Introduktion till strömmar](https://vimeo.com/199638421) \| \[Lecture
-  slides (pdf)\](\_Media_Bash-streams-introduction.pdf.md)
+  Introduktion till strömmar](https://vimeo.com/199638421) \| [Lecture
+  slides (pdf)](\_Media_Bash-streams-introduction.pdf.md)
   - [Introduktion till strömmar (vita
     tavlan-film)](https://vimeo.com/179322617)
 
 Lecture - Using streams:
 
 - [Bash - Använda strömmar - 1](https://vimeo.com/199637543) \|
-  [2](https://vimeo.com/199637534) \| \[Lecture slides
-  (pdf)\](\_Media_Bash-using-streams.pdf.md)
+  [2](https://vimeo.com/199637534) \| [Lecture slides
+  (pdf)](\_Media_Bash-using-streams.pdf.md)
 
 Redirecting streams:
 
@@ -317,7 +317,7 @@ Videos:
 
 - Introduktion till Strömmar: [(Swe)](https://vimeo.com/179322614)
 - [Bash - Använda strömmar - del 1/2](https://vimeo.com/199637543) (swe)
-  \[(pdf eng)\](\_Media_Bash-using-streams.pdf.md)
+  [(pdf eng)](\_Media_Bash-using-streams.pdf.md)
 - [Bash - Använda strömmar - del 2/2](https://vimeo.com/199637534) (Swe)
 - Bash - Pipes: [(Eng)](https://vimeo.com/179324163)
 - Använda pipes i bash (livekodning):

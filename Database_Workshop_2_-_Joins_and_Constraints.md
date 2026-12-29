@@ -1,5 +1,5 @@
 The purpose of this workshop is to solve
-\[Database:Assignment_2\_-\_JOINs_and_Constraints\](Database_Assignment_2\_-\_JOINs_and_Constraints.md)
+[Database:Assignment_2\_-\_JOINs_and_Constraints](Database_Assignment_2\_-\_JOINs_and_Constraints.md)
 (which isn't mandatory to hand in in all of our courses) together, so
 that you get the knowledge provided in the JOINs and Constraints
 assignment, without the stress of a deadline and handing it in for
@@ -8,7 +8,7 @@ grading.
 # Getting started
 
 Open
-\[Database:Assignment_2\_-\_JOINs_and_Constraints\](Database_Assignment_2\_-\_JOINs_and_Constraints.md)
+[Database:Assignment_2\_-\_JOINs_and_Constraints](Database_Assignment_2\_-\_JOINs_and_Constraints.md)
 in a new tab. That is the page with the instructions for the
 "assignment".
 
@@ -33,8 +33,8 @@ We'll show you (and you are welcome to copy what we do) some globbing
 and expansion in the bash shell. The globbing part is to get you
 familiar with a syntax you will use in the database assignment.
 
-We'll use \[the examples on the assignment
-page\](Database_Assignment_2\_-\_JOINs_and_Constraints.md#The_operators\_.5B.5D.2C\_.2A_and\_.7B.7D)
+We'll use [the examples on the assignment
+page](Database_Assignment_2\_-\_JOINs_and_Constraints.md#The_operators\_.5B.5D.2C\_.2A_and\_.7B.7D)
 as a starting point for this session.
 
 # Learn about the GLOB operator in SQLite3

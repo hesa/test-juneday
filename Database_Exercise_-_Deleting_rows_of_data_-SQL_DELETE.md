@@ -26,8 +26,8 @@ sqlite> .tables
 
 ## Task 1 - Open up the cars table and restore it from backup
 
-***Hint:** We have a page about \[Absolute and relative
-Paths\](Term_Absolute_and_relative_Path.md) which can be helpful for
+***Hint:** We have a page about [Absolute and relative
+Paths](Term_Absolute_and_relative_Path.md) which can be helpful for
 understanding how to copy files from one place to another*
 
 As usual, create a fresh empty directory for this exercise and `cd` to
@@ -269,7 +269,7 @@ What was wrong?
 
 ## Answers
 
-\[SQL_DELETE_Check_Answers\](SQL_DELETE_Check_Answers.md)
+[SQL_DELETE_Check_Answers](SQL_DELETE_Check_Answers.md)
 
 # Links
 

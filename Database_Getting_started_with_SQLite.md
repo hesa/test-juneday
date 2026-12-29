@@ -121,8 +121,8 @@ for now. We aim to add English videos in the future ™
   [(Swe)](https://vimeo.com/194837717) Download [my_books.sql used in
   the live
   video](https://raw.githubusercontent.com/progund/databases-introduction/master/introduction-to-sqlite3/my_books.sql)
-- Presentation (PDF) \[Getting started with SQLite3
-  (Eng)\](\_Media_L03_Getting_started_with_sqlite3.pdf.md)
+- Presentation (PDF) [Getting started with SQLite3
+  (Eng)](\_Media_L03_Getting_started_with_sqlite3.pdf.md)
 
 # Links
 

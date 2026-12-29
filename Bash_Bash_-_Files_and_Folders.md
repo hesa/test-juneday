@@ -16,7 +16,7 @@ Here are the lecture slides and the videos for this chapter
 
 - Föreläsningsvideo: [Bash - filer och
   kataloger](https://vimeo.com/199628779) (Swe) - Lecture slides:
-  \[Files and folders (pdf, Eng)\](\_Media_Bash-files-folders.pdf.md)
+  [Files and folders (pdf, Eng)](\_Media_Bash-files-folders.pdf.md)
 - English video: TODO
 
 # Exercises
@@ -365,8 +365,8 @@ After installing (or if you already had installed it), simply type
 
 If you felt that the redirection with the `>` thing was esoteric and
 weird, don't worry. We have a whole chapter dedicated to
-\[redirection\](Bash_Bash-Redirection.md) and one chapter for the
-\[standard streams\](Bash_Bash-Standard_streams.md). Why don't you check
+[redirection](Bash_Bash-Redirection.md) and one chapter for the
+[standard streams](Bash_Bash-Standard_streams.md). Why don't you check
 them out, when you have the time?
 
 # Links

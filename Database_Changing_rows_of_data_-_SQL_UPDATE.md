@@ -27,7 +27,7 @@ Key topics of the lecture:
 - Explain the need for the UPDATE statement by exemplifying how data
   frequently changes
 - UPDATE meta syntax:  
-  UPDATE \<table\> SET \<col\>=\<value\>\[,\<col\>=\<value\>\]\* WHERE
+  UPDATE \<table\> SET \<col\>=\<value\>[,\<col\>=\<value\>]\* WHERE
   \<criteria\>;
 - Showing how you can check that your update “worked”
 - Getting the WHERE clause right is very important - what happens
@@ -87,8 +87,8 @@ is in English
 - SQL UPDATE - Ändra data [(Swe)](https://vimeo.com/194837803)
 - SQL UPDATE - Ändra data livekodning
   [(Swe)](https://vimeo.com/194837826)
-- Presentation (PDF) \[Changing Data - SQL UPDATE
-  (Eng)\](\_Media_L04_Changing_data.pdf.md)
+- Presentation (PDF) [Changing Data - SQL UPDATE
+  (Eng)](\_Media_L04_Changing_data.pdf.md)
 
 # Links
 

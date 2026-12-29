@@ -19,9 +19,9 @@ chmod u+x scriptname.sh
 ```
 
 (where scriptname.sh should be the name of the script you want to change
-the permissions on). For more information check out the \[Exercises on
+the permissions on). For more information check out the [Exercises on
 Scripts
-Introduction\](MoreBash_Exercises\_-\_Scripts\_-\_Introduction.md)
+Introduction](MoreBash_Exercises\_-\_Scripts\_-\_Introduction.md)
 
 *Note: If you would like to change the permissions of many files at the
 same time you can type `chmod u+x *.sh` which changes the permission on
@@ -43,12 +43,12 @@ part of a path. The slash is the separator between directories or
 between directories and files in any UNIX-like environment (like bash).
 
 Check out the following page to learn more about permissions:
-\[Download_and_execute_scripts\](Download_files.md#Download_and_execute_scripts).
+[Download_and_execute_scripts](Download_files.md#Download_and_execute_scripts).
 
 Read more:
 
-- \[/mediawiki/index.php?title=Special%3ASearch&profile=default&search=%22permission+denied%22&fulltext=Search
-  Other pages discussing "permission denied" on this wiki\].
+- [/mediawiki/index.php?title=Special%3ASearch&profile=default&search=%22permission+denied%22&fulltext=Search
+  Other pages discussing "permission denied" on this wiki].
 
 ## xxx: command not found
 
@@ -84,8 +84,8 @@ export PATH=$PATH:/path/to/installation/directory
 
 Read more:
 
-- \[/mediawiki/index.php?title=Special%3ASearch&profile=default&search=%22command+not+found%22&fulltext=Search
-  Other pages discussing "command not found" on this wiki\].
+- [/mediawiki/index.php?title=Special%3ASearch&profile=default&search=%22command+not+found%22&fulltext=Search
+  Other pages discussing "command not found" on this wiki].
 
 ## My tool xxx is not working on my Mac as in your videos
 
@@ -128,8 +128,8 @@ DESCRIPTION
 ```
 
 You can see from the first lines that this is a BSD version. If you want
-to use the GNU versions of the tool you can use \[Homebrew or
-MacPorts\](Homebrew_and_Macports.md).
+to use the GNU versions of the tool you can use [Homebrew or
+MacPorts](Homebrew_and_Macports.md).
 
 Comparing this to a GNU version of stat:
 
@@ -251,8 +251,8 @@ to use C (which is a general locale).
 
 Read more:
 
-- \[/mediawiki/index.php?title=Special%3ASearch&profile=default&search=%22unexpected+token%22&fulltext=Search
-  Other pages discussing "unexpected token" on this wiki\].
+- [/mediawiki/index.php?title=Special%3ASearch&profile=default&search=%22unexpected+token%22&fulltext=Search
+  Other pages discussing "unexpected token" on this wiki].
 
 ## Problems running a script `` `<!DOCTYPE html>' ``
 

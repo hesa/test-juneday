@@ -8,7 +8,7 @@ Expand using link to the right to see the full content.
 
 ## Books this chapter belongs to
 
-- \[Bash-introduction\](Bash-introduction.md)
+- [Bash-introduction](Bash-introduction.md)
 
 ## Introduction
 
@@ -69,7 +69,7 @@ Other videos (from previous chapter if you want to re-visit):
 The first thing we want to help you with, is to maintain some order in
 your file system. It is not a good idea to keep all of your files in the
 home directory or Desktop (or similar). So the first command we want to
-teach you is \[`mkdir`\](Mkdir.md) (make directory).
+teach you is [`mkdir`](Mkdir.md) (make directory).
 
 Open your terminal. You are now in your home directory. Type the
 following:
@@ -85,7 +85,7 @@ that soon!
 
 You may now list all files in the current directory (the directory you
 ended up in when you started your terminal, the so called home
-directory). The command for listing files is called \[`ls`\](Ls.md):
+directory). The command for listing files is called [`ls`](Ls.md):
 
 ``` bash
 $ ls
@@ -146,7 +146,7 @@ Click OK and close the Explorer application.
 ## Ex 03 - changing directory and listing contents
 
 Now it’s time to go back to the terminal and change directory, using
-\[`cd`\](cd.md), to my_first_directory. To change directory means that
+[`cd`](cd.md), to my_first_directory. To change directory means that
 you enter a new directory, and that one becomes the current working
 directory. Enter the following:
 
@@ -195,7 +195,7 @@ $ cd ~
 ```
 
 Note how the prompt changes. Now for the second way to find out where we
-are, le'ts use \[`pwd`\](pwd.md). Issue the following:
+are, le'ts use [`pwd`](pwd.md). Issue the following:
 
 ``` bash
 $ pwd

@@ -53,8 +53,8 @@ mate or colleague or the teachers.
 
 ### Cygwin
 
-Read this first \[install additional software in
-cygwin\](Cygwin.md#Install_additional_software_in_cygwin).
+Read this first [install additional software in
+cygwin](Cygwin.md#Install_additional_software_in_cygwin).
 
 To install the SQLite package, click on the "Install Cygwin now" link on
 the [cygwin.com](http://cygwin.com/) web page or run your installer
@@ -272,13 +272,13 @@ language. So far, you have learned a few of them: `.open`, `.load`,
 
 The syntax in this question differs a lot from the syntax used in
 MariaDB. The syntax in this question works for SQLite3. If you want to
-see how you can investigate tables etc in MariaDB, please see \[This
-page\](Database_MariaDB_show_syntax.md)
+see how you can investigate tables etc in MariaDB, please see [This
+page](Database_MariaDB_show_syntax.md)
 
 ## Task 7 - Create an SQL text file with books
 
 *Hint: If you are unfamiliar with redirecting streams in bash, you can
-read about it in the \[Bash redirection\](Bash_Bash-Redirection.md)
+read about it in the [Bash redirection](Bash_Bash-Redirection.md)
 chapter of our introduction to bash book.*
 
 Exit the database again and in the shell, open your favorite text
@@ -356,8 +356,8 @@ lectures to come. For now, you can practise the SQL
 SELECT
 ```
 
-statement. Feel free to re-visit \[SELECT exercise
-chapter\](Database_Exercise\_-\_Retrieving_rows_of_data\_-\_SQL_SELECT.md)
+statement. Feel free to re-visit [SELECT exercise
+chapter](Database_Exercise\_-\_Retrieving_rows_of_data\_-\_SQL_SELECT.md)
 and try out the same exercises with the books table that you have
 created today.
 
@@ -555,7 +555,7 @@ Explain the following SQLite3 specific commands:
 
 ## Check your answers
 
-\[SQL SELECT Check Answers\](SQL_SELECT_Check_Answers.md)
+[SQL SELECT Check Answers](SQL_SELECT_Check_Answers.md)
 
 # Links
 

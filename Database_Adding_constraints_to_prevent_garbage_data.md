@@ -82,8 +82,8 @@ width="200"
 alt="Syntax difference ahead! Click on the image to see MariaDB version.|link=Database:MariaDB_constraints_triggers" />
 The syntax in this chapter differs a lot from the syntax used in
 MariaDB. The syntax in this chapter works for SQLite3. If you want to
-see how you can do constraints in MariaDB, please see \[This
-page\](Database_MariaDB_constraints_triggers.md)
+see how you can do constraints in MariaDB, please see [This
+page](Database_MariaDB_constraints_triggers.md)
 
 # Constraints
 
@@ -410,10 +410,10 @@ Error: NOT NULL constraint failed: users.user_name
   [(Swedish)](https://vimeo.com/194838411)
 - Constraints - Begränsningsvillkor 2/2
   [(Swedish)](https://vimeo.com/194838444)
-- Slides for the Constraints lecture \[(English
-  PDF)\](\_Media_L08_Constraints.pdf.md)
+- Slides for the Constraints lecture [(English
+  PDF)](\_Media_L08_Constraints.pdf.md)
 - [Databases - enum (video/eng)](https://vimeo.com/253775069) -
-  \[(English PDF)\](\_Media_DB_SQLite-Simulating_enums.pdf.md)
+  [(English PDF)](\_Media_DB_SQLite-Simulating_enums.pdf.md)
 
 # Links
 

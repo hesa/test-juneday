@@ -83,7 +83,7 @@ English. We plan to add English videos in the future.
   [(Swe)](https://vimeo.com/194838309)
 - Databaser 06 - SQL - INSERT - Lägga till rader med data livekodning
   [(Swe)](https://vimeo.com/194838331)
-- Presentation PDF \[(Eng)\](\_MEDIA_L06_Adding_new_data.pdf.md)
+- Presentation PDF [(Eng)](\_MEDIA_L06_Adding_new_data.pdf.md)
 
 # Links
 

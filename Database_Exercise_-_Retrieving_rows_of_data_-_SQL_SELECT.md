@@ -26,8 +26,8 @@ up and running database.
 
 Later on in the course, please revisit this page and do the exercises
 again, but with an actual database up and running. We suggest that you
-do this after the \[Getting started with
-SQLite\](Database_Getting_started_with_SQLite.md) lecture. But the
+do this after the [Getting started with
+SQLite](Database_Getting_started_with_SQLite.md) lecture. But the
 questions on this page is written so that you can answer them without a
 running database as well as with a live database.
 
@@ -217,11 +217,11 @@ see what the case is for the one you are using.
 
 If you don't know all answers to these questions, they are repeated in
 the
-\[Exercise\_-\_Getting_started_with_SQLite\](Database_Exercise\_-\_Getting_started_with_SQLite.md#Check_your_progress)
+[Exercise\_-\_Getting_started_with_SQLite](Database_Exercise\_-\_Getting_started_with_SQLite.md#Check_your_progress)
 chapter, so don't panic. That chapter actually asks you to revisit the
 questions on this page and do them again. That's why we have them on
 both pages. Do the questions you can here, and do the rest after reading
-\[Exercise\_-\_Getting_started_with_SQLite\](Database_Exercise\_-\_Getting_started_with_SQLite.md)
+[Exercise\_-\_Getting_started_with_SQLite](Database_Exercise\_-\_Getting_started_with_SQLite.md)
 .
 
 ## Check 01
@@ -314,7 +314,7 @@ Explain the following SQLite3 specific commands:
 
 ## Check your answers
 
-\[SQL SELECT Check Answers\](SQL_SELECT_Check_Answers.md)
+[SQL SELECT Check Answers](SQL_SELECT_Check_Answers.md)
 
 # Links
 

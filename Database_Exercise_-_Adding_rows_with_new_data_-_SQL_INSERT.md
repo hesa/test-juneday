@@ -579,7 +579,7 @@ sqlite> INSERT INTO customer(name, email) VALUES('Alan', 'alan@gu.se'),
 
 ## Suggested answers/solutions to check-your-progress
 
-\[SQL INSERT Check Answers\](SQL_INSERT_Check_Answers.md)
+[SQL INSERT Check Answers](SQL_INSERT_Check_Answers.md)
 
 # Links
 

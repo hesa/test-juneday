@@ -1,0 +1,11 @@
+> A computer network or data network is a digital telecommunications
+> network which allows nodes to share resources. In computer networks,
+> networked computing devices exchange data with each other using a data
+> link. The connections between nodes are established using either cable
+> media or wireless media.
+>
+> Source: [Wikipedia](https://en.wikipedia.org/wiki/Computer_network)
+> ([Creative Commons Attribution-ShareAlike
+> License](http://creativecommons.org/licenses/by-sa/3.0/))
+
+<a href="Category:Terms" class="wikilink" title="Network">Network</a>

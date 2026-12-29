@@ -8,7 +8,7 @@ Expand using link to the right to see the full content.
 
 ## Books this chapter belongs to
 
-- \[Bash-introduction\](Bash-introduction.md)
+- [Bash-introduction](Bash-introduction.md)
 
 ## Introduction
 
@@ -81,8 +81,8 @@ but looks like crap on other systems.
 - [Bash Text and text files (Full
   playlist)](https://vimeo.com/couchmode/channels/1346221) \| [Bash -
   Text and text files 1](https://vimeo.com/255025554) \|
-  [2](https://vimeo.com/255025538) \| \[Slides
-  (PDF)\](\_Media_02-Lecture-Bash_text_and_text_files.pdf.md) Total
+  [2](https://vimeo.com/255025538) \| [Slides
+  (PDF)](\_Media_02-Lecture-Bash_text_and_text_files.pdf.md) Total
   duration: 13m 19s
 
 ## Live coding videos
@@ -172,7 +172,7 @@ escaped "single quoute": `\'` .
 What else is the difference between double and single quotes? A lot. For
 instance, inside double quotes, variables are expanded to some value.
 But inside single quotes, text is treated
-\[verbatim\](Term_verbatim.md). Example:
+[verbatim](Term_verbatim.md). Example:
 
 ``` bash
 $ var="Hello bash"
@@ -190,7 +190,7 @@ variables](http://www.tldp.org/HOWTO/Bash-Prog-Intro-HOWTO-5.html))
 
 We declared a variable called var and initialized it to “Hello bash”.
 Then we echoed `$var` inside single quotes. It was echoed
-\[verbatim\](Term_verbatim.md). Next we echoed `$var` insided double
+[verbatim](Term_verbatim.md). Next we echoed `$var` insided double
 quotes, and the value of the variable was echoed instead.
 
 Bash has a number of very useful expansion features as well. Try this:
@@ -230,8 +230,8 @@ Number1 Number2 Number3 Number4 Number5 Number6 Number7 Number8 Number9
 $
 ```
 
-The trick is called "brace expansion" or "\[curly
-brace\](Term_curly-brace.md) expansion". It is a useful and powerful
+The trick is called "brace expansion" or "[curly
+brace](Term_curly-brace.md) expansion". It is a useful and powerful
 technique and you can read about it and some examples [here (Linux
 Journal)](http://www.linuxjournal.com/content/bash-brace-expansion).
 Imagine if you have files which follow some sequential pattern, like
@@ -249,9 +249,9 @@ useful indeed.
 [(eng)](https://vimeo.com/179039198) before doing this exercise.*
 
 OK, now we know a little about printing text. Let’s create a text file.
-A common way is of course to use an \[editor\](Editor.md) for that. We
+A common way is of course to use an [editor](Editor.md) for that. We
 strongly advise against using Notepad. There are a number of superior
-alternatives. We recommend using the \[Atom\](Editor.md#Atom_editor)
+alternatives. We recommend using the [Atom](Editor.md#Atom_editor)
 editor. If you really want to become efficient, we recommend to learn an
 editor that you can run inside the terminal, such as emacs or vim. With
 that, we mean editors you can start interactively inside the terminal
@@ -295,7 +295,7 @@ Expand using link to the right to see the solution.
 
 This is not really a solution but rather a comment about the exercise.
 It is important that you get familiar with using at least one decent
-text \[editor\](Editor.md) (like \[Atom\](Atom.md)), and this is
+text [editor](Editor.md) (like [Atom](Atom.md)), and this is
 regardless of whether you plan to study or work with systems
 administration, databases or programming (or even web development).
 Spend some time getting familiar with the editor you choose to use and
@@ -507,7 +507,7 @@ with it.
 doing this exercise.*
 
 We can also sort text (lexicographically). The natural ordering of text
-is based on the \[ascii table\](Term_ascii_table.md) of characters. It
+is based on the [ascii table](Term_ascii_table.md) of characters. It
 is like the phone book ordering (alphabetically) for normal text, only
 that upper case letters come before lower case letters. And the ascii
 table has also many non­alphabetical characters, of course, but for text

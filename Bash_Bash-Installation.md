@@ -8,7 +8,7 @@ Expand using link to the right to see the full content.
 
 ## Books this chapter belongs to
 
-- \[Bash-introduction\](Bash-introduction.md)
+- [Bash-introduction](Bash-introduction.md)
 
 ## Introduction
 
@@ -68,13 +68,13 @@ See below for individual links to the videos.
 Your environment for the introduction to Bash course material consists
 of these parts:
 
-- Terminal environment with a \[Shell\](Shell.md) (e.g.
-  \[Cygwin\](Cygwin.md) and \[bash\](bash.md))
-  - \[Install bash\](Using_bash.md#Install) and
-  - \[Install additional
-    software\](Using_bash.md#Install_additional_software)
+- Terminal environment with a [Shell](Shell.md) (e.g.
+  [Cygwin](Cygwin.md) and [bash](bash.md))
+  - [Install bash](Using_bash.md#Install) and
+  - [Install additional
+    software](Using_bash.md#Install_additional_software)
 - Editor - e.g. Atom - a text editor for writing programs and text
-  - \[Install Atom\](Editor.md#Atom_editor)
+  - [Install Atom](Editor.md#Atom_editor)
   - For advanced users with a developing background and experience from
     using the command line in UNIX-like environments, we recommend emacs
     or vim (probably not a good idea for beginners).
@@ -85,9 +85,9 @@ of these parts:
 
 ### Videos
 
-- Navigate through directories using \[ls\](ls.md), \[cd\](cd.md) and
-  \[pwd\](pwd.md) and create and remove directories and files using
-  \[mkdir\](mkdir.md), \[rmdir\](rmdir.md) and \[rm\](rm.md)
+- Navigate through directories using [ls](ls.md), [cd](cd.md) and
+  [pwd](pwd.md) and create and remove directories and files using
+  [mkdir](mkdir.md), [rmdir](rmdir.md) and [rm](rm.md)
   [(eng)](https://vimeo.com/172745629)
 
 # Exercises

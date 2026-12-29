@@ -1,4 +1,4 @@
-This is a scratch pad for \[Rikard\](User_Rikard.md) where he documents
+This is a scratch pad for [Rikard](User_Rikard.md) where he documents
 bash idioms pro memoriam.
 
 ## Arguments

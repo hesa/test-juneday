@@ -8,18 +8,18 @@ databases and operating systems.
 ## Trouble shooting
 
 If you run into trouble while running the various scripts in this book,
-you can look at our \[FAQ\](FAQ.md) for some common problems and their
+you can look at our [FAQ](FAQ.md) for some common problems and their
 solutions.
 
 # Chapters
 
-- \[Bash-Installation\](Bash_Bash-Installation.md)
-- \[Bash-introduction\](Bash_Bash-introduction.md)
-- \[Bash - Files and Folders\](Bash\_-\_Files_and_Folders.md)
-- \[Bash-structure\](Bash_Bash-structure.md)
-- \[Bash-Text_files\](Bash_Bash-Text_files.md)
-- \[Bash-Standard streams\](Bash_Bash-Standard_streams.md)
-- \[Bash-Redirection\](Bash_Bash-Redirection.md)
+- [Bash-Installation](Bash_Bash-Installation.md)
+- [Bash-introduction](Bash_Bash-introduction.md)
+- [Bash - Files and Folders](Bash\_-\_Files_and_Folders.md)
+- [Bash-structure](Bash_Bash-structure.md)
+- [Bash-Text_files](Bash_Bash-Text_files.md)
+- [Bash-Standard streams](Bash_Bash-Standard_streams.md)
+- [Bash-Redirection](Bash_Bash-Redirection.md)
 
 ## Chapter completeness (for teachers)
 

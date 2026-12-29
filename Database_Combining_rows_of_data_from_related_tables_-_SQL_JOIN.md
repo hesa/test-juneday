@@ -218,16 +218,16 @@ future.
 
 - Databaser 07 - Koppla ihop data från tabeller som hör ihop
   [(Swe)](https://vimeo.com/194838371)
-- Presentation PDF \[Related data in related tables
-  (Eng)\](\_Media_L07_Related_data_in_related_tables.pdf.md)
+- Presentation PDF [Related data in related tables
+  (Eng)](\_Media_L07_Related_data_in_related_tables.pdf.md)
 - [Databases - decomposing (Full
   playlist)](https://vimeo.com/couchmode/channels/1373390) \|
   [Databases - decomposing 1/3](https://vimeo.com/267584351) \|
   [Databases - decomposing 2/3](https://vimeo.com/267584386) \|
   [Databases - decomposing 3/3](https://vimeo.com/267584369) \|
-  \[Database - Decomposing a table
-  (PDF)\](\_Media_Database\_-\_Decomposing_a_table.pdf.md)
-- \[Extra lecture on JOINs (pdf)\](\_Media_ExtraJoins.pdf.md)
+  [Database - Decomposing a table
+  (PDF)](\_Media_Database\_-\_Decomposing_a_table.pdf.md)
+- [Extra lecture on JOINs (pdf)](\_Media_ExtraJoins.pdf.md)
   - Extra joins, Video (1/2) [SQL Extra - Extra Joins
     1](https://vimeo.com/249813551)
   - Extra joins, Video (2/2) [SQL Extra - Extra Joins

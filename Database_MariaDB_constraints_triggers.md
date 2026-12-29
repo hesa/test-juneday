@@ -188,5 +188,5 @@ know about them. We hope you had use for this mini-introduction.
 
 # Navigation
 
-\[Back to the SQLite version page (Adding
-constraints...)\](Database_Adding_constraints_to_prevent_garbage_data.md)
+[Back to the SQLite version page (Adding
+constraints...)](Database_Adding_constraints_to_prevent_garbage_data.md)

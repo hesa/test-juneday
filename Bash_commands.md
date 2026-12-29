@@ -1,8 +1,8 @@
 # Exercises
 
-\[Shell Tool exercises\](ShellTools_Exercises.md)
+[Shell Tool exercises](ShellTools_Exercises.md)
 
-\[Shell Tool exercises (extra)\](ShellTools_ExercisesExtra.md) - some
+[Shell Tool exercises (extra)](ShellTools_ExercisesExtra.md) - some
 challenging extra exercises. Mostly for the fun of it.
 
 # bc

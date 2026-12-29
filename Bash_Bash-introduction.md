@@ -8,7 +8,7 @@ Expand using link to the right to see the full content.
 
 ## Books this chapter belongs to
 
-- \[Bash-introduction\](Bash-introduction.md)
+- [Bash-introduction](Bash-introduction.md)
 
 ## Introduction
 
@@ -42,8 +42,8 @@ All videos in this chapter:
   [5](https://vimeo.com/254509983) \| [Using bash
   (live)](https://vimeo.com/179023407) \| [File system and bash
   (live)](https://vimeo.com/172745629) \| [Bash introduction solutions
-  to the exercises](https://vimeo.com/179026524) \| \[Introduction to
-  bash (slides in pdf)\](\_Media_Lecture-Introduction-to-bash.pdf.md)
+  to the exercises](https://vimeo.com/179026524) \| [Introduction to
+  bash (slides in pdf)](\_Media_Lecture-Introduction-to-bash.pdf.md)
 
 Svensk kanal på Vimeo: Introduktion till Bash:
 [(Swe)](https://vimeo.com/channels/1171902)
@@ -99,13 +99,13 @@ directory? (Look at the prompt)
 
 ## Ex 02 - Running `pwd`
 
-Issue the command \[`pwd`\](pwd.md). What does bash answer you?
+Issue the command [`pwd`](pwd.md). What does bash answer you?
 
 ## Ex 03 - Listing files and directory contents
 
 It is useful to investigate what files are in the current directory. You
 can do this in many ways. Using bash you can use the command
-\[`ls`\](ls.md) (which is short for list files). Type `ls` (and Enter).
+[`ls`](ls.md) (which is short for list files). Type `ls` (and Enter).
 Do you see any files in your home directory? Is it really empty?
 
 ## Ex 04 - Using file browser to look at directory contents
@@ -118,12 +118,12 @@ home directory in the hierarchy under cygwin.
 
 ## Ex 05 - Using `bc`
 
-Now it's time to use the calculator \[`bc`\](bc.md). (Note that if you
+Now it's time to use the calculator [`bc`](bc.md). (Note that if you
 get `bc - command not found` you need to install bc using the cygwin
 installation software, or similar if you are on a different platform -
 consult your teacher or supervisor) The `bc` command can be run
-interactively. An \[interactive
-program\](Programming_terms.md#interactive_program) is a program which
+interactively. An [interactive
+program](Programming_terms.md#interactive_program) is a program which
 starts and waits for user input or actions. The interactive calculator
 `bc` can be started by issuing the command `bc` on the command line. The
 application then opens an interactive shell awaiting your commands. You
@@ -318,7 +318,7 @@ What's going on here? In the age of typewriters there was a special key
 that switched the paper to the next line. Some thing with terminal (and
 text files actually). If you want the text to stop at a specific place
 and continue on the next line you need to insert a
-\[newline\](Programming_terms.md#newline).
+[newline](Programming_terms.md#newline).
 
 ``` bash
 $ echo -n "Hello bash"
@@ -363,7 +363,7 @@ This newline is caused by the "\n" character in the string
 
 # Links
 
-- \[Shell tools reference card\](Shell_tool_reference_card.md)
+- [Shell tools reference card](Shell_tool_reference_card.md)
 
 ## External links
 

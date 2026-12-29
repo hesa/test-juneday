@@ -129,8 +129,8 @@ the next chapter. Enjoy!
     3/4](https://vimeo.com/199649887)
   - [Databaser - utvinna data från webbsida - del
     4/4](https://vimeo.com/199649856)
-- Slides for the above lecture: \[Scraping data - an example with
-  municipalities\](\_Media_L09_Municipal_example.pdf.md) (PDF, English)
+- Slides for the above lecture: [Scraping data - an example with
+  municipalities](\_Media_L09_Municipal_example.pdf.md) (PDF, English)
 
 # Links
 

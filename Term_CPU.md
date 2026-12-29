@@ -1,0 +1,16 @@
+> A central processing unit (CPU) is the electronic circuitry within a
+> computer that carries out the instructions of a computer program by
+> performing the basic arithmetic, logical, control and input/output
+> (I/O) operations specified by the instructions. The computer industry
+> has used the term "central processing unit" at least since the early
+> 1960s. Traditionally, the term "CPU" refers to a processor, more
+> specifically to its processing unit and control unit (CU),
+> distinguishing these core elements of a computer from external
+> components such as main memory and I/O circuitry.
+>
+> Source:
+> [Wikipedia](https://en.wikipedia.org/wiki/Central_processing_unit)
+> ([Creative Commons Attribution-ShareAlike
+> License](http://creativecommons.org/licenses/by-sa/3.0/))
+
+<a href="Category:Terms" class="wikilink" title="CPU">CPU</a>

@@ -85,8 +85,8 @@ is in English
 - SQL DELETE - Radera rader av data [(Swe)](https://vimeo.com/194838245)
 - SQL DELETE - Radera rader av data livekodning
   [(Swe)](https://vimeo.com/194838268)
-- Presentation (PDF) \[Deleting data - SQL DELETE
-  (Eng)\](\_Media_L05_Deleting_data.pdf.md)
+- Presentation (PDF) [Deleting data - SQL DELETE
+  (Eng)](\_Media_L05_Deleting_data.pdf.md)
 
 # Links
 

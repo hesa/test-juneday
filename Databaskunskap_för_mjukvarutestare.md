@@ -2,13 +2,13 @@
 
 ## Huvudbok - Introduction to databases
 
-Den bok vi kommer syssla mest med är \[Introduction to
-Databases\](Introduction_to_Databases.md) där vi lär oss att använda
+Den bok vi kommer syssla mest med är [Introduction to
+Databases](Introduction_to_Databases.md) där vi lär oss att använda
 SQLite3 som databashanterarare och grunderna i språket SQL. Emellertid
 är alla övningar, exempel och inlämningsuppgifter skrivna utifrån att vi
 använder bash (i t ex Cygwin eller terminalen i Mac OS), så det finns
-inslag i schemat som länkar till andra böcker, så som \[Bash
-introduction\](Bash-introduction.md).
+inslag i schemat som länkar till andra böcker, så som [Bash
+introduction](Bash-introduction.md).
 
 I kursens sista del kommer vi även att titta på hur man får en
 Java-applikation att prata med en databas via JDBC-APIet, så där kommer
@@ -32,10 +32,10 @@ På tentan ges betyget IG, G eller VG.
 
 Exempel på resulta från en gammal tenta:
 
-- \[Genomgång av frågor-svar från en riktigt gammal men liknande
-  tenta\](\_Media_Tentagenomgång.pdf.md)
-- \[Urval
-  exempeltentafrågor\](\_Media_Exempelfrågor-tenta-databasdelen-tig058.pdf.md)
+- [Genomgång av frågor-svar från en riktigt gammal men liknande
+  tenta](\_Media_Tentagenomgång.pdf.md)
+- [Urval
+  exempeltentafrågor](\_Media_Exempelfrågor-tenta-databasdelen-tig058.pdf.md)
 
 ## Inlämningsuppgifter
 
@@ -103,13 +103,13 @@ innehållet i eventuella extragenomgångar på övningspassen.
 ### Filmer att se (helst före denna dag!)
 
 - [Introduktion till databaser](https://vimeo.com/194837636)
-- \[Presentation (PDF)\](\_Media_L01_Introduction_to_databases.pdf.md)
+- [Presentation (PDF)](\_Media_L01_Introduction_to_databases.pdf.md)
 
 ### Pass kl 09-12
 
 - 09-10 Introduktion och presentation av kursen
-  - Kapitel i databasboken: \[Database:Introduction to
-    Databases\](Database_Introduction_to_Databases.md)
+  - Kapitel i databasboken: [Database:Introduction to
+    Databases](Database_Introduction_to_Databases.md)
   - Slide "L01 Introduction to databases"
 - 10-12 Installation av Cygwin och SQLite3 (gemensam aktivitet)
 
@@ -117,13 +117,13 @@ innehållet i eventuella extragenomgångar på övningspassen.
 
 - 13-14 Introduktion till Cygwin och bash
   - Kapitel i Bash-boken:
-    \[Bash:Bash-Installation\](Bash_Bash-Installation.md)
-    \[Bash:Bash-introduction\](Bash_Bash-introduction.md)
-- 14.15-15.00 Övningar Cygwin/Bash LÄNK: \[Bash introduction (samma som
-  ovan)\](Bash_Bash-introduction.md)(om ni känner er hemma på Bash, gå
+    [Bash:Bash-Installation](Bash_Bash-Installation.md)
+    [Bash:Bash-introduction](Bash_Bash-introduction.md)
+- 14.15-15.00 Övningar Cygwin/Bash LÄNK: [Bash introduction (samma som
+  ovan)](Bash_Bash-introduction.md)(om ni känner er hemma på Bash, gå
   direkt till databasövnignen!)
-  - Övningar Databas-intro: Ex01 Introduction \[Exercise Introduction to
-    databases\](Database_Exercise\_-\_Introduction_to_Databases.md)
+  - Övningar Databas-intro: Ex01 Introduction [Exercise Introduction to
+    databases](Database_Exercise\_-\_Introduction_to_Databases.md)
 
 ## Fredag den 13/1 (förmiddag)
 
@@ -131,17 +131,17 @@ innehållet i eventuella extragenomgångar på övningspassen.
 
 - [SQL SELECT Videoföreläsning om att hämta
   data](https://vimeo.com/194837668)
-- \[Föreläsnings-PDF\](\_Media_L02_Retrieving_data.pdf.md)
+- [Föreläsnings-PDF](\_Media_L02_Retrieving_data.pdf.md)
 
 ### Pass kl 09-12
 
 - 09.00 - 10.00 - Föreläsning SQL SELECT (retreiving data) Slide: "L02
   Retrieving data"
-  - Kapitel i databasboken: \[Retrieving data - SQL
-    SELECT\](Database_Retrieving_rows_of_data\_-\_SQL_SELECT.md)
+  - Kapitel i databasboken: [Retrieving data - SQL
+    SELECT](Database_Retrieving_rows_of_data\_-\_SQL_SELECT.md)
 - 10.15 - 11.00 - Slide L02 forts.
-- 11.15 - 12.00 - Övningar SELECT (endast teori) \[Exercise SQL
-  SELECT\](Database_Exercise\_-\_Retrieving_rows_of_data\_-\_SQL_SELECT.md)
+- 11.15 - 12.00 - Övningar SELECT (endast teori) [Exercise SQL
+  SELECT](Database_Exercise\_-\_Retrieving_rows_of_data\_-\_SQL_SELECT.md)
 - Om tid finns över - börja med Assignment 01 - SELECT-delen
 - Gå igenom SQLite-manualens syntaxdiagram
 
@@ -155,43 +155,43 @@ Bash:
   [(Swe)](https://vimeo.com/channels/1171891)
 - Redirection [(eng)](https://vimeo.com/channels/1118493) [Omdirigering
   (Swe)](https://vimeo.com/channels/1171874)
-- Presentation \[Text
-  files\](\_Media_02-Lecture-Bash_text_and_text_files.pdf.md)
-- Presentation \[Bash - redirecting
-  streams\](\_Media_L05-Bash-cygwin-redirecting.pdf.md)
+- Presentation [Text
+  files](\_Media_02-Lecture-Bash_text_and_text_files.pdf.md)
+- Presentation [Bash - redirecting
+  streams](\_Media_L05-Bash-cygwin-redirecting.pdf.md)
 
 Databas:
 
 - Kom igång med SQLite3 [(Swe)](https://vimeo.com/194837742)
 - Kom igång med SQLite3 Live-kodning
   [(Swe)](https://vimeo.com/194837717)
-- Presentation (PDF) \[Getting started with SQLite3
-  (Eng)\](\_Media_L03_Getting_started_with_sqlite3.pdf.md)
+- Presentation (PDF) [Getting started with SQLite3
+  (Eng)](\_Media_L03_Getting_started_with_sqlite3.pdf.md)
 
 ### Pass kl 09-12
 
-- 09.00 - 10.00 Föreläsning \[Text
-  files\](\_Media_02-Lecture-Bash_text_and_text_files.pdf.md) och
-  \[Bash - redirecting
-  streams\](\_Media_L05-Bash-cygwin-redirecting.pdf.md)
-  - Kapitel i bashboken: \[Bash - Text files\](Bash_Bash-Text_files.md)
-    och \[Bash - redirection\](Bash_Bash-Redirection.md)
+- 09.00 - 10.00 Föreläsning [Text
+  files](\_Media_02-Lecture-Bash_text_and_text_files.pdf.md) och
+  [Bash - redirecting
+  streams](\_Media_L05-Bash-cygwin-redirecting.pdf.md)
+  - Kapitel i bashboken: [Bash - Text files](Bash_Bash-Text_files.md)
+    och [Bash - redirection](Bash_Bash-Redirection.md)
 - 10.15 - 11.00 Övningar text files och redirect
-- 11.15 - 12.00 Föreläsning \[Getting started with SQLite3
-  PDF\](\_Media_L03_Getting_started_with_sqlite3.pdf.md)
-  - Kapitel i databasboken: \[Getting started with
-    SQLite\](Database_Getting_started_with_SQLite.md)
+- 11.15 - 12.00 Föreläsning [Getting started with SQLite3
+  PDF](\_Media_L03_Getting_started_with_sqlite3.pdf.md)
+  - Kapitel i databasboken: [Getting started with
+    SQLite](Database_Getting_started_with_SQLite.md)
 
 ### Pass kl 13-16
 
 Eftermiddagen vigs åt övnignar i bash och SQLite3
 
-- Övningar \[Exercise - Getting started with
-  SQLite\](Database_Exercise\_-\_Getting_started_with_SQLite.md)
+- Övningar [Exercise - Getting started with
+  SQLite](Database_Exercise\_-\_Getting_started_with_SQLite.md)
 - Fortsätt med bashövningarna från förmiddagen om ni blir klara med
   SQLite3-övningen
-- Vill ni ha mer bash, se filmerna och gör övningarna här \[Bash
-  standard streams\](Bash_Bash-Standard_streams.md)
+- Vill ni ha mer bash, se filmerna och gör övningarna här [Bash
+  standard streams](Bash_Bash-Standard_streams.md)
 
 ## Fredag den 20/1 (förmiddag)
 
@@ -200,18 +200,18 @@ Eftermiddagen vigs åt övnignar i bash och SQLite3
 - SQL UPDATE - Ändra data [(Swe)](https://vimeo.com/194837803)
 - SQL UPDATE - Ändra data livekodning
   [(Swe)](https://vimeo.com/194837826)
-- Föreläsnings-PDF \[Changing Data - SQL UPDATE
-  (Eng)\](\_Media_L04_Changing_data.pdf.md)
+- Föreläsnings-PDF [Changing Data - SQL UPDATE
+  (Eng)](\_Media_L04_Changing_data.pdf.md)
 
 ### Pass kl 09-12
 
-- 09.00 - 10.00 Föreläsning \[Changing Data - SQL
-  UPDATE\](\_Media_L04_Changing_data.pdf.md)
-  - Kapitel i databasboken: \[Changing rows of data - SQL
-    UPDATE\](Database_Changing_rows_of_data\_-\_SQL_UPDATE.md)
+- 09.00 - 10.00 Föreläsning [Changing Data - SQL
+  UPDATE](\_Media_L04_Changing_data.pdf.md)
+  - Kapitel i databasboken: [Changing rows of data - SQL
+    UPDATE](Database_Changing_rows_of_data\_-\_SQL_UPDATE.md)
 - 10.15 - 12.00 Övningar UPDATE Ex04
-  - Länk till övningen: \[Exercise - Changing rows of data - SQL
-    UPDATE\](Database_Exercise\_-\_Changing_rows_of_data\_-\_SQL_UPDATE.md)
+  - Länk till övningen: [Exercise - Changing rows of data - SQL
+    UPDATE](Database_Exercise\_-\_Changing_rows_of_data\_-\_SQL_UPDATE.md)
 - If needed, hand out extra exercises
 
 ## Tisdag den 24/1 (heldag)
@@ -228,38 +228,38 @@ Eftermiddagen vigs åt övnignar i bash och SQLite3
 
 ### PDF:er till filmerna ovan
 
-- Föreläsnings-PDF \[Deleting data - SQL DELETE
-  (Eng)\](\_Media_L05_Deleting_data.pdf.md)
-- Föreläsnings-PDF \[(Eng)\](\_MEDIA_L06_Adding_new_data.pdf.md)
+- Föreläsnings-PDF [Deleting data - SQL DELETE
+  (Eng)](\_Media_L05_Deleting_data.pdf.md)
+- Föreläsnings-PDF [(Eng)](\_MEDIA_L06_Adding_new_data.pdf.md)
 
 ### Pass kl 09-12
 
 09.00 - 10.00 Föreläsning "Deleting data"
-\[Föreläsnings-PDF\](\_Media_L05_Deleting_data.pdf.md)
+[Föreläsnings-PDF](\_Media_L05_Deleting_data.pdf.md)
 
-- Kapitel i databasboken \[Deleting rows of data -SQL
-  DELETE\](Database_Deleting_rows_of_data\_-SQL_DELETE.md)
+- Kapitel i databasboken [Deleting rows of data -SQL
+  DELETE](Database_Deleting_rows_of_data\_-SQL_DELETE.md)
 
 10.15 - 12.00 Övningar DELETE
 
-- Länk till övningskapitlet \[Exercise - Deleting rows of data -SQL
-  DELETE\](Database_Exercise\_-\_Deleting_rows_of_data\_-SQL_DELETE.md)
+- Länk till övningskapitlet [Exercise - Deleting rows of data -SQL
+  DELETE](Database_Exercise\_-\_Deleting_rows_of_data\_-SQL_DELETE.md)
 
 ### Pass kl 13-16
 
 13.00 - 14.00 Föreläsning "Adding new data"
-\[Föreläsnings-PDF\](\_MEDIA_L06_Adding_new_data.pdf.md)
+[Föreläsnings-PDF](\_MEDIA_L06_Adding_new_data.pdf.md)
 
-- Kapitel i databasboken \[Adding rows with new data - SQL
-  INSERT\](Database_Adding_rows_with_new_data\_-\_SQL_INSERT.md)
+- Kapitel i databasboken [Adding rows with new data - SQL
+  INSERT](Database_Adding_rows_with_new_data\_-\_SQL_INSERT.md)
 
 14.15 - 15.00 Övningar INSERT
 
-- Länk till övningskapitlet \[Exercise - Adding rows with new data - SQL
-  INSERT\](Database_Exercise\_-\_Adding_rows_with_new_data\_-\_SQL_INSERT.md)
+- Länk till övningskapitlet [Exercise - Adding rows with new data - SQL
+  INSERT](Database_Exercise\_-\_Adding_rows_with_new_data\_-\_SQL_INSERT.md)
 
-15.15 Presentera \[Assignment 1 - The
-basics\](Database_Assignment_1\_-\_The_basics.md) - Deadline 30/1.
+15.15 Presentera [Assignment 1 - The
+basics](Database_Assignment_1\_-\_The_basics.md) - Deadline 30/1.
 Eleverna uppmuntras sätta fart med den.
 
 - Handledning Assignment 1
@@ -292,25 +292,25 @@ Deadline inlämning 1. Inga lektioner (det är ju måndag!).
 
 - Databaser 07 - Koppla ihop data från tabeller som hör ihop
   [(Swe)](https://vimeo.com/194838371)
-- Föreläsnings-PDF: \[Related data in related tables
-  (Eng)\](\_Media_L07_Related_data_in_related_tables.pdf.md)
+- Föreläsnings-PDF: [Related data in related tables
+  (Eng)](\_Media_L07_Related_data_in_related_tables.pdf.md)
 
 ### Pass kl 09-12
 
-09.00 - 10.00 Föreläsning om JOIN \[Related data in related tables
-(Eng)\](\_Media_L07_Related_data_in_related_tables.pdf.md)
+09.00 - 10.00 Föreläsning om JOIN [Related data in related tables
+(Eng)](\_Media_L07_Related_data_in_related_tables.pdf.md)
 
-- Kapitel i databasboken: \[Combining rows of data from related tables -
+- Kapitel i databasboken: [Combining rows of data from related tables -
   SQL
-  JOIN\](Database_Combining_rows_of_data_from_related_tables\_-\_SQL_JOIN.md)
+  JOIN](Database_Combining_rows_of_data_from_related_tables\_-\_SQL_JOIN.md)
 
 10.15 - 12.00 Övningar
-\[JOIN\](Database_Exercise\_-\_Combining_rows_of_data_from_related_tables\_-\_SQL_JOIN.md)
+[JOIN](Database_Exercise\_-\_Combining_rows_of_data_from_related_tables\_-\_SQL_JOIN.md)
 
 ### Pass kl 13-16
 
 - Fortsätt med Övningar
-  \[JOIN\](Database_Exercise\_-\_Combining_rows_of_data_from_related_tables\_-\_SQL_JOIN.md)
+  [JOIN](Database_Exercise\_-\_Combining_rows_of_data_from_related_tables\_-\_SQL_JOIN.md)
 
 ## Fredag den 3/2 (förmiddag)
 
@@ -320,18 +320,18 @@ Deadline inlämning 1. Inga lektioner (det är ju måndag!).
   [(Swedish)](https://vimeo.com/194838411)
 - Constraints - Begränsningsvillkor 2/2
   [(Swedish)](https://vimeo.com/194838444)
-- Slides for the Constraints lecture \[(English
-  PDF)\](\_Media_L08_Constraints.pdf.md)
+- Slides for the Constraints lecture [(English
+  PDF)](\_Media_L08_Constraints.pdf.md)
 
 ### Pass kl 09-12
 
-Föreläsning \[Constraints\](\_Media_L08_Constraints.pdf.md)
+Föreläsning [Constraints](\_Media_L08_Constraints.pdf.md)
 
-- Kapitel i databasboken: \[Adding constraints to prevent garbage
-  data\](Database_Adding_constraints_to_prevent_garbage_data.md)
-- Övningar begränsningsvillkor (constraints): \[Exercise - Adding
+- Kapitel i databasboken: [Adding constraints to prevent garbage
+  data](Database_Adding_constraints_to_prevent_garbage_data.md)
+- Övningar begränsningsvillkor (constraints): [Exercise - Adding
   constraints to prevent garbage
-  data\](Database_Exercise\_-\_Adding_constraints_to_prevent_garbage_data.md)
+  data](Database_Exercise\_-\_Adding_constraints_to_prevent_garbage_data.md)
 
 ## Tisdag den 7/2 (heldag)
 
@@ -343,18 +343,18 @@ Föreläsning \[Constraints\](\_Media_L08_Constraints.pdf.md)
 ### Pass kl 09-12
 
 Föreläsning Scraping data - an example with municipalities
-\[Föreläsnings-PDF\](\_Media_L09_Municipal_example.pdf.md)
+[Föreläsnings-PDF](\_Media_L09_Municipal_example.pdf.md)
 
 ### Pass kl 13-16
 
-Övnignar \[Scraping data from the
-web\](Database_Exercise\_-\_Scraping_data_from_the_web.md)
+Övnignar [Scraping data from the
+web](Database_Exercise\_-\_Scraping_data_from_the_web.md)
 
 ### Kapitel i databasboken
 
-- \[Scraping data from the web\](Database_Scraping_data_from_the_web.md)
-- \[Exercise - Scraping data from the
-  web\](Database_Exercise\_-\_Scraping_data_from_the_web.md)
+- [Scraping data from the web](Database_Scraping_data_from_the_web.md)
+- [Exercise - Scraping data from the
+  web](Database_Exercise\_-\_Scraping_data_from_the_web.md)
 
 ## Fredag den 10/2 (förmiddag)
 
@@ -367,15 +367,15 @@ web\](Database_Exercise\_-\_Scraping_data_from_the_web.md)
 ### Pass kl 09-12
 
 - 09.00 - 10.00 - Föreläsning - introduktion till JDBC
-  \[Föreläsnings-PDF\](\_Media_L10_Accessing_databases_from_application.pdf.md)
+  [Föreläsnings-PDF](\_Media_L10_Accessing_databases_from_application.pdf.md)
 - 10.15 - 11.00 - Övningar JDBC
 - 11.15 - 12.00 - Handledning Assignment 2
 
 #### Kapitel i databasboken
 
-- \[JDBC introduktion\](JavaDB_Introduction_to_JDBC.md)
-- \[Övningar JDBC
-  introduktion\](JavaDB_Exercise\_-\_Introduction_to_JDBC.md)
+- [JDBC introduktion](JavaDB_Introduction_to_JDBC.md)
+- [Övningar JDBC
+  introduktion](JavaDB_Exercise\_-\_Introduction_to_JDBC.md)
 
 Kom igång med JDBC - drivrutin mm Ni får halvfärdiga program att leka
 med och lära er av.
@@ -384,20 +384,20 @@ med och lära er av.
 
 - Moduler avklarade: RELATIONER, CONSTRAINTS,MUNICIPAL EXAMPLE DATABASE,
   (JDBC 1 (basic))
-- Inlämning 2 heter: \[Assignment 2 - JOINs and
-  Constraints\](Database_Assignment_2\_-\_JOINs_and_Constraints.md)
+- Inlämning 2 heter: [Assignment 2 - JOINs and
+  Constraints](Database_Assignment_2\_-\_JOINs_and_Constraints.md)
 - *Inlämningsuppgiften innehåller delar från alla SQL-kapitel* **men
   inte JDBC**
-- Presentera \[assignment 3 - SQL
-  injection\](JavaDB_Assignment\_-\_SQL_injection.md)
+- Presentera [assignment 3 - SQL
+  injection](JavaDB_Assignment\_-\_SQL_injection.md)
 
 ## Måndag 13/2 Deadline Assignment 2
 
 Inga lektioner (det är ju måndag) men glöm inte bort att deadline för
 assignment 2 är idag kl 23.55!
 
-Länk till inlämningsuppgiften: \[Assignment 2 - JOINs and
-Constraints\](Database_Assignment_2\_-\_JOINs_and_Constraints.md)
+Länk till inlämningsuppgiften: [Assignment 2 - JOINs and
+Constraints](Database_Assignment_2\_-\_JOINs_and_Constraints.md)
 
 ## Tisdag den 14/2 (heldag)
 
@@ -413,19 +413,19 @@ Constraints\](Database_Assignment_2\_-\_JOINs_and_Constraints.md)
 ### Pass kl 09-12
 
 - Föreläsning JDBC INSERT, UPDATE and SQL-Injections
-  \[Föreläsnings-PDF\](\_Media_L11_INSERT_and_UPDATE.pdf.md)
+  [Föreläsnings-PDF](\_Media_L11_INSERT_and_UPDATE.pdf.md)
 
 ### Pass kl 13-16
 
 - Övningar JDBC INSERT, UPDATE and SQL-Injections - Länk till
-  övningskapitlet: \[Övning -
-  JDBC-INSERT-UPDATE-SQLInjection\](JavaDB_Exercise\_-\_JDBC-INSERT-UPDATE-SQLInjection.md)
+  övningskapitlet: [Övning -
+  JDBC-INSERT-UPDATE-SQLInjection](JavaDB_Exercise\_-\_JDBC-INSERT-UPDATE-SQLInjection.md)
 
 ### Kapitel i databasboken
 
-- \[JDBC-INSERT-UPDATE-SQLInjection\](JavaDB_JDBC-INSERT-UPDATE-SQLInjection.md)
-- \[Övning -
-  JDBC-INSERT-UPDATE-SQLInjection\](JavaDB_Exercise\_-\_JDBC-INSERT-UPDATE-SQLInjection.md)
+- [JDBC-INSERT-UPDATE-SQLInjection](JavaDB_JDBC-INSERT-UPDATE-SQLInjection.md)
+- [Övning -
+  JDBC-INSERT-UPDATE-SQLInjection](JavaDB_Exercise\_-\_JDBC-INSERT-UPDATE-SQLInjection.md)
 
 ## Fredag den 17/2 (förmiddag)
 
@@ -437,15 +437,15 @@ Constraints\](Database_Assignment_2\_-\_JOINs_and_Constraints.md)
 ### Pass kl 09-12
 
 - Föreläsning PreparedStatement - protect against SQL injections
-  \[Föreläsnings-PDF\](\_Media_L12_PreparedStatement.pdf.md)
-- Övningar PreparedStatement - Länk till övingskapitlet: \[Övning -
-  PreparedStatement\](JavaDB_Exercise\_-\_PreparedStatement.md)
+  [Föreläsnings-PDF](\_Media_L12_PreparedStatement.pdf.md)
+- Övningar PreparedStatement - Länk till övingskapitlet: [Övning -
+  PreparedStatement](JavaDB_Exercise\_-\_PreparedStatement.md)
 
 ### Kapitel i databasboken
 
-- \[PreparedStatement\](JavaDB_PreparedStatement.md)
-- \[Övning -
-  PreparedStatement\](JavaDB_Exercise\_-\_PreparedStatement.md)
+- [PreparedStatement](JavaDB_PreparedStatement.md)
+- [Övning -
+  PreparedStatement](JavaDB_Exercise\_-\_PreparedStatement.md)
 
 ## Tisdag den 21/2 (heldag)
 
@@ -458,25 +458,25 @@ Ber om ursäkt, hade glömt länka dem - se dem när ni har tid!
 
 ### Pass kl 09-12
 
-- Kapitel i databasboken: \[Commit och
-  Rollback\](JavaDB_Commit\_-\_Rollback.md)
-- Lecture slides (PDF) \[Transactions - Commit and
-  Rollback\](\_Media_L13-Commit-Rollback.pdf.md)
+- Kapitel i databasboken: [Commit och
+  Rollback](JavaDB_Commit\_-\_Rollback.md)
+- Lecture slides (PDF) [Transactions - Commit and
+  Rollback](\_Media_L13-Commit-Rollback.pdf.md)
 
 ### Pass kl 13-16
 
-Övningskapitel i databasboken: \[Övningar commit
-rollback\](JavaDB_Exercise\_-\_Commit\_-\_Rollback.md)
+Övningskapitel i databasboken: [Övningar commit
+rollback](JavaDB_Exercise\_-\_Commit\_-\_Rollback.md)
 
-Om ni vill så börjar ni med \[inlämning
-3\](JavaDB_Assignment\_-\_SQL_injection.md) efter att ni är färdiga med
+Om ni vill så börjar ni med [inlämning
+3](JavaDB_Assignment\_-\_SQL_injection.md) efter att ni är färdiga med
 övningarna på commit/rollback.
 
 ## Fredag den 24/2 (förmiddag)
 
 ### Pass kl 09-12
 
-Genomgång \[inlämning 3\](JavaDB_Assignment\_-\_SQL_injection.md)
+Genomgång [inlämning 3](JavaDB_Assignment\_-\_SQL_injection.md)
 
 ### OBS! Deadline inlämning 3 är fredag 3/3!
 
@@ -530,10 +530,10 @@ Kommer som filmer - LINKS TODO
 
 Exempel på resulta från en gammal tenta:
 
-- \[Genomgång av frågor-svar från en riktigt gammal men liknande
-  tenta\](\_Media_Tentagenomgång.pdf.md)
-- \[Urval
-  exempeltentafrågor\](\_Media_Exempelfrågor-tenta-databasdelen-tig058.pdf.md)
+- [Genomgång av frågor-svar från en riktigt gammal men liknande
+  tenta](\_Media_Tentagenomgång.pdf.md)
+- [Urval
+  exempeltentafrågor](\_Media_Exempelfrågor-tenta-databasdelen-tig058.pdf.md)
 
 ## Datum to be decided(Obetalt)
 
@@ -546,32 +546,32 @@ material (filmer etc)
 
 | Kapitel | Antal sidor | Artefakter |
 |----|----|----|
-| \[Database:Introduction to Databases\](Database_Introduction_to_Databases.md) | X pages | (Text TODO, Slides Done!, Swedish Videos done!) |
-| \[Database:Exercise - Introduction to Databases\](Database_Exercise\_-\_Introduction_to_Databases.md) | 3 pages | (5 Exercises Done!) |
-| \[Database:Retrieving rows of data - SQL SELECT\](Database_Retrieving_rows_of_data\_-\_SQL_SELECT.md) | X pages | (Text TODO, Slides Done!, Videos Done!) |
-| \[Database:Exercise - Retrieving rows of data - SQL SELECT\](Database_Exercise\_-\_Retrieving_rows_of_data\_-\_SQL_SELECT.md) | 3 pages | (7 Exercises Done!) |
-| \[Database:Getting started with SQLite\](Database_Getting_started_with_SQLite.md) | X pages | (Text TODO, Slides Done!, Swedish Videos Done!) |
-| \[Database:Exercise - Getting started with SQLite\](Database_Exercise\_-\_Getting_started_with_SQLite.md) | 7 pages | (10 Exercises Done!) |
-| \[Database:Changing rows of data - SQL UPDATE\](Database_Changing_rows_of_data\_-\_SQL_UPDATE.md) | X pages | (Text TODO, Slides Done!, Swedish Videos Done!) |
-| \[Database:Exercise - Changing rows of data - SQL UPDATE\](Database_Exercise\_-\_Changing_rows_of_data\_-\_SQL_UPDATE.md) | 4 pages | (6 Exercises Done!) |
-| \[Database:Deleting rows of data -SQL DELETE\](Database_Deleting_rows_of_data\_-SQL_DELETE.md) | X pages | (Text TODO, Slides Done!, Swedish Videos Done!) |
-| \[Database:Exercise - Deleting rows of data -SQL DELETE\](Database_Exercise\_-\_Deleting_rows_of_data\_-SQL_DELETE.md) | 4 pages | (5 Exercises Done!) |
-| \[Database:Adding rows with new data - SQL INSERT\](Database_Adding_rows_with_new_data\_-\_SQL_INSERT.md) | X pages | (Text TODO, Slides Done!, Swedish Videos Done!) |
-| \[Database:Exercise - Adding rows with new data - SQL INSERT\](Database_Exercise\_-\_Adding_rows_with_new_data\_-\_SQL_INSERT.md) | 7 pages | (7 Exercises Done!) |
-| \[Database:Assignment 1 - The basics\](Database_Assignment_1\_-\_The_basics.md) | 8 pages | (Text Done! Files uploaded to Github.com Done!) |
-| \[Database:Combining rows of data from related tables - SQL JOIN\](Database_Combining_rows_of_data_from_related_tables\_-\_SQL_JOIN.md) | X pages | (Text TODO, Slides Done!, Videos (1 Swedish) Done!) |
-| \[Database:Exercise - Combining rows of data from related tables - SQL JOIN\](Database_Exercise\_-\_Combining_rows_of_data_from_related_tables\_-\_SQL_JOIN.md) | 11 pages | (12 exercises Done!) |
-| \[Database:Adding constraints to prevent garbage data\](Database_Adding_constraints_to_prevent_garbage_data.md) | X pages | (Text TODO, Slides Done! (English), Videos (two Swedish) Done!) |
-| \[Database:Exercise - Adding constraints to prevent garbage data\](Database_Exercise\_-\_Adding_constraints_to_prevent_garbage_data.md) | 10 pages | (6 exercises Done!) |
-| \[Database:Scraping data from the web\](Database_Scraping_data_from_the_web.md) | X pages | (Text TODO, Slides (Eng)Done!, Videos TODO) |
-| \[Database:Exercise - Scraping data from the web\](Database_Exercise\_-\_Scraping_data_from_the_web.md) | 12 pages | (5 exercises Done!) |
-| \[Database:Assignment 2 - JOINs and Constraints\](Database_Assignment_2\_-\_JOINs_and_Constraints.md) | 9 pages | (Text Done! Files uploaded to github) |
-| \[JavaDB:Introduction to JDBC\](JavaDB_Introduction_to_JDBC.md) | X pages | (Text TODO, Slides Done!, Videos (3 Swedish) Done!) |
-| \[JavaDB:Exercise - Introduction to JDBC\](JavaDB_Exercise\_-\_Introduction_to_JDBC.md) | 8 pages | (8 Exercises Done!) |
-| \[JDBC forts och SQL injections\](JavaDB_JDBC-INSERT-UPDATE-SQLInjection.md) | X pages | (Text TODO, Slides Done!, Videos (3 Swedish) Done!) |
-| \[Exercise - JDBC forts och SQL injections\](JavaDB_Exercise\_-\_JDBC-INSERT-UPDATE-SQLInjection.md) | 11 pages | (5 Exercises Done!) |
-| \[JDBC - Prepared statement\](JavaDB_PreparedStatement.md) | X pages | (Text TODO, Slides Done!, Videos (1 Swedish) DONE!) |
-| \[Exercise - JDBC - Prepared statement\](JavaDB_Exercise\_-\_PreparedStatement.md) | 5 pages | (8 Exercises) |
-| \[COMMIT och ROLLBACK\](JavaDB_Commit\_-\_Rollback.md) | X pages | (Text TODO, Slides Done!, Videos (1 Swedish) Done!) |
-| \[Övning - COMMIT och ROLLBACK\](JavaDB_Exercise\_-\_Commit\_-\_Rollback.md) | 9 pages | (5 Exercises Done!) |
-| \[Assignment 3\](JavaDB_Assignment\_-\_SQL_injection.md) | X pages | (Text, Slides, Videos, Exercises) |
+| [Database:Introduction to Databases](Database_Introduction_to_Databases.md) | X pages | (Text TODO, Slides Done!, Swedish Videos done!) |
+| [Database:Exercise - Introduction to Databases](Database_Exercise\_-\_Introduction_to_Databases.md) | 3 pages | (5 Exercises Done!) |
+| [Database:Retrieving rows of data - SQL SELECT](Database_Retrieving_rows_of_data\_-\_SQL_SELECT.md) | X pages | (Text TODO, Slides Done!, Videos Done!) |
+| [Database:Exercise - Retrieving rows of data - SQL SELECT](Database_Exercise\_-\_Retrieving_rows_of_data\_-\_SQL_SELECT.md) | 3 pages | (7 Exercises Done!) |
+| [Database:Getting started with SQLite](Database_Getting_started_with_SQLite.md) | X pages | (Text TODO, Slides Done!, Swedish Videos Done!) |
+| [Database:Exercise - Getting started with SQLite](Database_Exercise\_-\_Getting_started_with_SQLite.md) | 7 pages | (10 Exercises Done!) |
+| [Database:Changing rows of data - SQL UPDATE](Database_Changing_rows_of_data\_-\_SQL_UPDATE.md) | X pages | (Text TODO, Slides Done!, Swedish Videos Done!) |
+| [Database:Exercise - Changing rows of data - SQL UPDATE](Database_Exercise\_-\_Changing_rows_of_data\_-\_SQL_UPDATE.md) | 4 pages | (6 Exercises Done!) |
+| [Database:Deleting rows of data -SQL DELETE](Database_Deleting_rows_of_data\_-SQL_DELETE.md) | X pages | (Text TODO, Slides Done!, Swedish Videos Done!) |
+| [Database:Exercise - Deleting rows of data -SQL DELETE](Database_Exercise\_-\_Deleting_rows_of_data\_-SQL_DELETE.md) | 4 pages | (5 Exercises Done!) |
+| [Database:Adding rows with new data - SQL INSERT](Database_Adding_rows_with_new_data\_-\_SQL_INSERT.md) | X pages | (Text TODO, Slides Done!, Swedish Videos Done!) |
+| [Database:Exercise - Adding rows with new data - SQL INSERT](Database_Exercise\_-\_Adding_rows_with_new_data\_-\_SQL_INSERT.md) | 7 pages | (7 Exercises Done!) |
+| [Database:Assignment 1 - The basics](Database_Assignment_1\_-\_The_basics.md) | 8 pages | (Text Done! Files uploaded to Github.com Done!) |
+| [Database:Combining rows of data from related tables - SQL JOIN](Database_Combining_rows_of_data_from_related_tables\_-\_SQL_JOIN.md) | X pages | (Text TODO, Slides Done!, Videos (1 Swedish) Done!) |
+| [Database:Exercise - Combining rows of data from related tables - SQL JOIN](Database_Exercise\_-\_Combining_rows_of_data_from_related_tables\_-\_SQL_JOIN.md) | 11 pages | (12 exercises Done!) |
+| [Database:Adding constraints to prevent garbage data](Database_Adding_constraints_to_prevent_garbage_data.md) | X pages | (Text TODO, Slides Done! (English), Videos (two Swedish) Done!) |
+| [Database:Exercise - Adding constraints to prevent garbage data](Database_Exercise\_-\_Adding_constraints_to_prevent_garbage_data.md) | 10 pages | (6 exercises Done!) |
+| [Database:Scraping data from the web](Database_Scraping_data_from_the_web.md) | X pages | (Text TODO, Slides (Eng)Done!, Videos TODO) |
+| [Database:Exercise - Scraping data from the web](Database_Exercise\_-\_Scraping_data_from_the_web.md) | 12 pages | (5 exercises Done!) |
+| [Database:Assignment 2 - JOINs and Constraints](Database_Assignment_2\_-\_JOINs_and_Constraints.md) | 9 pages | (Text Done! Files uploaded to github) |
+| [JavaDB:Introduction to JDBC](JavaDB_Introduction_to_JDBC.md) | X pages | (Text TODO, Slides Done!, Videos (3 Swedish) Done!) |
+| [JavaDB:Exercise - Introduction to JDBC](JavaDB_Exercise\_-\_Introduction_to_JDBC.md) | 8 pages | (8 Exercises Done!) |
+| [JDBC forts och SQL injections](JavaDB_JDBC-INSERT-UPDATE-SQLInjection.md) | X pages | (Text TODO, Slides Done!, Videos (3 Swedish) Done!) |
+| [Exercise - JDBC forts och SQL injections](JavaDB_Exercise\_-\_JDBC-INSERT-UPDATE-SQLInjection.md) | 11 pages | (5 Exercises Done!) |
+| [JDBC - Prepared statement](JavaDB_PreparedStatement.md) | X pages | (Text TODO, Slides Done!, Videos (1 Swedish) DONE!) |
+| [Exercise - JDBC - Prepared statement](JavaDB_Exercise\_-\_PreparedStatement.md) | 5 pages | (8 Exercises) |
+| [COMMIT och ROLLBACK](JavaDB_Commit\_-\_Rollback.md) | X pages | (Text TODO, Slides Done!, Videos (1 Swedish) Done!) |
+| [Övning - COMMIT och ROLLBACK](JavaDB_Exercise\_-\_Commit\_-\_Rollback.md) | 9 pages | (5 Exercises Done!) |
+| [Assignment 3](JavaDB_Assignment\_-\_SQL_injection.md) | X pages | (Text, Slides, Videos, Exercises) |

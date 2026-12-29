@@ -148,8 +148,8 @@ NULL        Henrik and Rikard  1234567
 
 # Lecture slides and videos
 
-- Lecture presentation: \[NULL - representing absence of a value
-  (PDF)\](\_Media_Databases\_-\_NULL\_-\_representing_absence_of_a_value.pdf.md)
+- Lecture presentation: [NULL - representing absence of a value
+  (PDF)](\_Media_Databases\_-\_NULL\_-\_representing_absence_of_a_value.pdf.md)
 - [Databases - NULL
   (Playlist)](https://vimeo.com/couchmode/channels/1369587) \|
   [Databases - NULL 1/3](https://vimeo.com/266466722) \|

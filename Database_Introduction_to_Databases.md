@@ -67,13 +67,13 @@ lecture.
 # Introduction
 
 This first chapter introduces you to the concept of
-\[databases\](Term_Database.md) and \[database management
-systems\](Term_DatabaseManagementSystem.md), as well as how to
-communicate with databases using the \[SQL query
-language\](Term_SQL.md).
+[databases](Term_Database.md) and [database management
+systems](Term_DatabaseManagementSystem.md), as well as how to
+communicate with databases using the [SQL query
+language](Term_SQL.md).
 
 A database is a structured collection of data, organized in
-\[tables\](Term_Table.md). A table, in turn, is a collection of related
+[tables](Term_Table.md). A table, in turn, is a collection of related
 data organized in rows and columns.
 
 Let's use an example (very simplified to make a point) to clear out all
@@ -128,7 +128,7 @@ containers for the actual data, organized in columns and rows.
 The software which controls and organizes the data in the database is
 called a database management system (or DBMS). Sometimes we are sloppy
 and call a DBMS a "database". In this course, we will use
-\[SQLite\](SQLite.md) as the database management system. We will
+[SQLite](SQLite.md) as the database management system. We will
 interact directly via the database management system SQLite, as we learn
 how to retrieve, manipulate, delete and add data to various databases
 managed by SQLite.
@@ -155,8 +155,8 @@ simplified the picture greatly).
 # Videos
 
 - Introduktion till databaser [(Swe)](https://vimeo.com/194837636)
-- Presentation \[Introduction to databases PDF
-  (Eng)\](\_Media_L01_Introduction_to_databases.pdf.md)
+- Presentation [Introduction to databases PDF
+  (Eng)](\_Media_L01_Introduction_to_databases.pdf.md)
 
 # Links
 

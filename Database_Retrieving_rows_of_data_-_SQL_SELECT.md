@@ -66,7 +66,7 @@ The main terms and concepts covered in this lecture are:
 - We use a BNF-like meta syntax like:  
   `SELECT column[,column]* FROM table [WHERE criteria];`
   - Explain that this is a formal syntax about the SQL syntax and that
-    \[ \] means “optionally followed by” and \* means “zero or more
+    [ ] means “optionally followed by” and \* means “zero or more
     times” etc. If the students don’t like or understand this meta
     syntax, show or refer them to the graphical syntax on the SQLite
     online documentation - which we usually describe as a “car race
@@ -75,10 +75,10 @@ The main terms and concepts covered in this lecture are:
   - Main point here is that the `*` in the meta syntax is not a verbatim
     \* like the one in SQL meaning “every column”.
 - A think some students struggle to understand is using a complex WHERE
-  condition on the same column, like e.g. \[...\] WHERE name = "William"
+  condition on the same column, like e.g. [...] WHERE name = "William"
   OR name = "Bill"
   - The surprising thing for some students is that you can’t say (like
-    in natural languages) \[...\] WHERE name = "William" OR "Bill" since
+    in natural languages) [...] WHERE name = "William" OR "Bill" since
     in formal languages such as SQL, the operands of the OR operator
     need to be both of type boolean (true/false).
 
@@ -105,19 +105,19 @@ Note: So far, the video is mostly in Swedish but the slides are in
 English
 
 - SQL SELECT - Hämta rader med data [(Swe)](https://vimeo.com/194837668)
-- SQL SELECT - Presentation \[Retrieving data PDF
-  (Eng)\](\_Media_L02_Retrieving_data.pdf.md)
+- SQL SELECT - Presentation [Retrieving data PDF
+  (Eng)](\_Media_L02_Retrieving_data.pdf.md)
 
 Extra lectures (if there's time);
 
 - [Databases - WHERE clause (Full
   playlist)](https://vimeo.com/couchmode/channels/1369913) \|
   [Databases - where 1/2](https://vimeo.com/266664127) \|
-  [2/2](https://vimeo.com/266664136) \| \[SQL WHERE clause
-  (PDF)\](\_Media_Database_SQL\_-\_WHERE_clause.pdf.md)
+  [2/2](https://vimeo.com/266664136) \| [SQL WHERE clause
+  (PDF)](\_Media_Database_SQL\_-\_WHERE_clause.pdf.md)
 - [Databases - create statement (eng.
-  video)](https://vimeo.com/253775086) \| \[CREATE TABLE syntax
-  (PDF)\](\_Media_Extra-lecture-Create-table.pdf.md)
+  video)](https://vimeo.com/253775086) \| [CREATE TABLE syntax
+  (PDF)](\_Media_Extra-lecture-Create-table.pdf.md)
 
 # Links
 
