@@ -7,8 +7,7 @@ Databases\](Introduction_to_Databases.md) där vi lär oss att använda
 SQLite3 som databashanterarare och grunderna i språket SQL. Emellertid
 är alla övningar, exempel och inlämningsuppgifter skrivna utifrån att vi
 använder bash (i t ex Cygwin eller terminalen i Mac OS), så det finns
-inslag i schemat som länkar till andra böcker, så som \[Bash
-introduction\](Bash-introduction.md).
+inslag i schemat som länkar till andra böcker, så som \[Bash introduction\](Bash-introduction.md).
 
 I kursens sista del kommer vi även att titta på hur man får en
 Java-applikation att prata med en databas via JDBC-APIet, så där kommer
