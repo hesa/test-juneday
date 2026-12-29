@@ -2,8 +2,7 @@
 
 ## Huvudbok - Introduction to databases
 
-Den bok vi kommer syssla mest med är \[Introduction to
-Databases\](Introduction_to_Databases.md) där vi lär oss att använda
+Den bok vi kommer syssla mest med är [Introduction to Databases](Introduction_to_Databases.md) där vi lär oss att använda
 SQLite3 som databashanterarare och grunderna i språket SQL. Emellertid
 är alla övningar, exempel och inlämningsuppgifter skrivna utifrån att vi
 använder bash (i t ex Cygwin eller terminalen i Mac OS), så det finns
